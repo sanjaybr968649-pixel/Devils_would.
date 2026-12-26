@@ -1,34 +1,28 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DEVIL // STATUS TERMINAL</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devil's Land | Status Demo</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#07070b;color:#f5f5f7;font-family:Arial,sans-serif;background-image:radial-gradient(ellipse at top,#350711,transparent 55%)}
-main{max-width:510px;margin:auto;padding:18px 15px 60px}.bar{display:flex;justify-content:space-between;color:#aaa;font-size:12px;letter-spacing:2px}.chip{border:1px solid #8d2033;border-radius:30px;padding:6px 10px;color:#ff526c}
-.hero{text-align:center;padding:52px 5px 34px}.devil{font-size:65px;text-shadow:0 0 22px #f03}.small{font-size:11px;letter-spacing:4px;color:#ff5a75;font-weight:bold}
-h1{font-size:38px;margin:12px 0;line-height:1.02}h1 span{color:#ff2449}.muted{color:#9b9ba8;font-size:14px;line-height:1.6}
-.panel{background:linear-gradient(145deg,#171720,#0f1016);border:1px solid #3a2029;border-radius:16px;padding:20px;margin:14px 0;box-shadow:0 10px 25px #0007}
-.label{font-size:10px;letter-spacing:2px;color:#999;text-transform:uppercase}.status{font-size:22px;font-weight:800;color:#ff294d;margin:12px 0}.line{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #292933;font-size:13px}.line:last-child{border:0}.line b{color:#ff526c;text-align:right}
-.loss{text-align:center;background:#210a11;border:1px solid #8c1c32;border-radius:16px;padding:24px 16px;margin:22px 0}.amount{font-size:43px;font-weight:900;color:#ff2449;margin:12px}.cta{padding:15px;border:1px solid #ff2449;color:#ff405e;font-weight:900;letter-spacing:2px;border-radius:9px;margin-top:16px}
-h2{font-size:21px}.scroll{font-size:11px;color:#777;letter-spacing:2px;margin-top:25px}footer{text-align:center;color:#777;font-size:10px;line-height:1.7;margin-top:32px}.demo{display:inline-block;color:#ffb6c1;border:1px solid #713041;padding:6px 10px;border-radius:6px;margin-top:8px}
-.reveal{opacity:0;transform:translateY(22px);transition:all .7s ease}.reveal.show{opacity:1;transform:none}
-</style>
-</head>
-<body><main>
-<div class="bar"><span>DEVIL // STATUS TERMINAL</span><span class="chip">DEMO MODE</span></div>
-<header class="hero">
-<div class="devil">😈</div><div class="small">WELCOME BACK</div>
-<h1>YOUR <span>DEVIL</span><br>STATUS</h1>
-<p class="muted">Scroll to reveal the final status report</p><div class="scroll">↓ SCROLL DOWN ↓</div>
-</header>
-<section class="panel reveal"><div class="label">Devil account status</div><div class="status">● DELETED</div><p class="muted">Fictional status simulation — account removal screen</p></section>
-<section class="panel reveal"><div class="label">Permanent account notice</div><h2>Your Devil account was<br><span style="color:#ff294d">deleted permanently</span></h2><p class="muted">Never active again · No account access</p></section>
-<section class="panel reveal"><div class="label">Device status</div><div class="line"><span>All connected devices</span><b>INACTIVE</b></div><div class="line"><span>Device access</span><b>DISABLED</b></div><div class="line"><span>Reactivation</span><b>UNAVAILABLE</b></div></section>
-<section class="panel reveal"><div class="label">Premium status</div><div class="status">PREMIUM DELETED</div><p class="muted">Premium account and subscriptions shown as lost in this fictional report.</p><div class="line"><span>Subscriptions</span><b>CANCELLED</b></div><div class="line"><span>Premium access</span><b>REMOVED</b></div></section>
-<section class="loss reveal"><div class="small">COMPLETE LOSS</div><h2>Everything is gone</h2><p class="muted">Premium account · Subscriptions · Device access</p><div class="amount">₹10,000</div><div class="label">Total amount spent (demo value)</div><div class="cta">PERMANENTLY DELETED</div></section>
-<section class="panel reveal"><div class="label">Final report</div><h2 style="color:#ff294d">NEVER ACTIVE AGAIN</h2><p class="muted">Your Devil account is marked deleted in this demo. All premium access and devices are shown inactive.</p></section>
-<footer>DEVIL STATUS TERMINAL<br>Fictional prank / UI demo only<br><span class="demo">NOT A REAL ACCOUNT SERVICE</span></footer>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#08080d;color:#f5f5f7;font-family:Arial,sans-serif;background-image:radial-gradient(ellipse at top,#390914,transparent 60%)}
+main{max-width:480px;margin:auto;padding:22px 16px 60px}.brand{display:flex;justify-content:space-between;font-size:11px;letter-spacing:2px;color:#aaa}.tag{border:1px solid #7d2637;color:#ff7088;padding:6px 9px;border-radius:20px}
+.hero{text-align:center;padding:55px 8px 28px}.emoji{font-size:62px;text-shadow:0 0 22px #f24}.tiny{color:#ff607a;letter-spacing:3px;font-weight:bold;font-size:11px}h1{font-size:31px;line-height:1.12;margin:13px 0}h1 span{color:#ff2449}.muted{color:#999ba9;font-size:13px;line-height:1.6}
+.box{background:linear-gradient(145deg,#191923,#101116);border:1px solid #39202a;border-radius:17px;padding:22px;margin:14px 0;box-shadow:0 12px 28px #0007}
+label{display:block;color:#b4b4c0;font-size:12px;margin:16px 0 8px}input{width:100%;padding:14px 13px;border-radius:10px;border:1px solid #383844;background:#090a10;color:#fff;font-size:16px;outline:none}input:focus{border-color:#ff3658;box-shadow:0 0 0 2px #ff244922}
+button{width:100%;padding:15px;border:0;border-radius:10px;background:linear-gradient(90deg,#a90f2d,#f32a4c);color:white;font-weight:800;letter-spacing:1px;font-size:14px;margin-top:20px}
+.status{color:#ff3658;font-size:22px;font-weight:900;margin:12px 0}.line{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #292933;font-size:13px;gap:10px}.line:last-child{border:0}.line b{color:#ff607a;text-align:right}
+.loss{text-align:center;background:#210a12;border:1px solid #872038;border-radius:16px;padding:24px 16px;margin:20px 0}.amount{font-size:42px;font-weight:900;color:#ff2449;margin:12px}
+.hidden{display:none}.demo-note{text-align:center;color:#7d7e8b;font-size:10px;line-height:1.6;margin-top:28px}
+</style></head><body><main>
+<div class="brand"><span>DEVIL // STATUS TERMINAL</span><span class="tag">DEMO</span></div>
+<header class="hero"><div class="emoji">😈</div><div class="tiny">WELCOME BACK</div><h1>TO THE <span>DEVIL'S LAND</span></h1><p class="muted">Your account portal</p></header>
+<section class="box" id="login"><div class="tiny">YOUR ACCOUNT</div>
+<form id="form"><label for="account">Your account name</label><input id="account" value="The Devil" autocomplete="off" required>
+<label for="pass">Password</label><input id="pass" type="password" placeholder="Enter demo password" autocomplete="off" required>
+<p class="muted">Fictional sign-in screen. Password is not saved or sent anywhere.</p><button type="submit">CONTINUE</button></form></section>
+<div id="report" class="hidden">
+<section class="box"><div class="tiny">ACCOUNT STATUS</div><div class="status">● DELETED</div><h2>Your account was deleted permanently</h2><p class="muted">You lost everything. This is a fictional status report.</p></section>
+<section class="box"><div class="tiny">DEVICE STATUS</div><div class="line"><span>All connected devices</span><b>INACTIVE</b></div><div class="line"><span>Device access</span><b>DISABLED</b></div><div class="line"><span>Reactivation</span><b>UNAVAILABLE</b></div></section>
+<section class="box"><div class="tiny">PREMIUM ACCOUNT</div><div class="status">PREMIUM DELETED</div><div class="line"><span>Subscriptions</span><b>CANCELLED</b></div><div class="line"><span>Premium access</span><b>REMOVED</b></div></section>
+<section class="loss"><div class="tiny">COMPLETE LOSS</div><h2>Everything is gone</h2><p class="muted">Premium account · Subscriptions · Device access</p><div class="amount">₹10,000</div><div class="muted">Total amount spent (demo figure)</div><div class="status">PERMANENTLY DELETED</div><h3>NEVER ACTIVE AGAIN</h3></section></div>
+<footer class="demo-note">DEVIL'S LAND — fictional prank / UI demo<br>Does not access or change real accounts or devices. Password input is discarded immediately.</footer>
 </main>
-<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.15});document.querySelectorAll('.reveal').forEach(x=>io.observe(x));</script>
-</body></html>
+<script>document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();document.getElementById('pass').value='';document.getElementById('login').classList.add('hidden');document.getElementById('report').classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});});</script></body></html>
